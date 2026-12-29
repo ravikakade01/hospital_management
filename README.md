@@ -143,14 +143,17 @@ spring.jpa.show-sql=true
 - To reduce manual paperwork.
 - To provide a user-friendly hospital management platform.
 
+## more about project
+
+the overall control is provided to the admin itself. Admin entry is already executed in database.Following is admin login details-
+username- admin@medicare.com
+password- Admin@123
+
 ## 👨‍💻 Developed By
 
-**Suyash Rasal & Team**
+**Ravi kakade**
 
 **Project:** Hospital Management System
 
 **Technology:** React.js, Java Spring Boot & MySQL
 
-## 📄 License
-
-This project was developed for educational purposes as part of an academic project.
